@@ -1,0 +1,16 @@
+dict1={'charan':533,'sai':462,'kalki':1,'power':91}
+print(dict1)
+print(dict1.get('sai')) #key tho value ni access chestam
+print(dict1.get('power',"invalid key"))#value lekapothe error ivvadhu output loo none ani vastadhi or none place loo alternate word(invalid key) ayena ivvachu aadhe advantade deniki
+print(dict1.keys())
+print(dict1.values())
+print(dict1.items())
+# for i,j in dict1.items():
+#     print(i,j)
+dict1.update({'power': 99})#update previous values based on key ,if key value is not present it creates new key and value pair
+print(dict1)
+dict1.update([('first',1),('second',2)]) #we can add data in list with a tuple format,if key already exist it changes the value
+
+print(dict1.pop('second'))#it deletes the key value and return the value of a key
+print(dict1.popitem())#it deletes the key value and return the value of a key
+print(dict1.pop('fire',"invalid key"))#edge case #it returns invalid key if key is not found
